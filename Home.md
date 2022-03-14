@@ -91,10 +91,10 @@ This results in a control like this:
 
 ![image](https://user-images.githubusercontent.com/11022970/158085218-2e45c7e0-f406-4ad3-a12f-3ab49a05757d.png)
 
-Read the [full documentation](full_documentation) to understand more about each entity.
+Read the [full documentation](Documentation) to understand more about each entity.
 
 ## Full Documentation
-Read the [full documentation](full_documentation) to explore all capabilities of the integration.
+Read the [full documentation](Documentation) to explore all capabilities of the integration.
 
 ## FAQs
 I will be collating and answering frequently asked questions in this section.
