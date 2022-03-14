@@ -1,7 +1,13 @@
 # Welcome to the Rinnai Touch wiki!
 
 ## Quick Start
-The integration will be integrated with HACS. Steps to install will follow here once that is complete. To install in the meantime, follow the instructions in the README.md file.
+Use [HACS](https://hacs.xyz/docs/basic/getting_started) to install by adding the repository and downloading any version from 0.9.0.
+
+![Add to HACS](https://user-images.githubusercontent.com/11022970/158087663-8f4d2ce8-436e-4f99-adeb-bcf96ceacf92.png)
+
+![Add Integration](https://user-images.githubusercontent.com/11022970/158087687-54985fea-0a81-45e4-8ec7-5a14dc4e7136.png)
+
+After a restart and browser refresh, look for the Rinnai Touch integration.
 
 ### General features
 The integration connects to a Rinnai Touch Wifi unit and allows control of your climate unit at home. It features just about all functions available on the Rinnai Touch App or the NC-x controllers:
